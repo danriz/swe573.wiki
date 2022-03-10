@@ -9,7 +9,7 @@ Unfortunately my company blocked access to github. What is worse, my own persona
 ### About the wikidata
 Wiki data provides a template for data entry about any topic. For example, for a human, there are fields related to being a human such as birth date, name, occupation etc. For a war, there are Belligerents, data, location and result. In other words, it provides a template for data entry and retrival.
 With wiki data API, any developer can retrieve current data by providing inputs.
-####Query Builder
+#### Query Builder
 The wikidata query builder enables search data in a structured way. All the wiki entries use the standard format, thus it enables anyone to filter the data. All the data entries with related field can be listed. For example, the country Italy is listed in the wiki entries can be found the link below.
 
 https://w.wiki/4wBL
