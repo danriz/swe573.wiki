@@ -14,3 +14,10 @@ The wikidata query builder enables search data in a structured way. All the wiki
 
 https://w.wiki/4wBL
 https://query.wikidata.org/querybuilder/?uselang=en&query=%7B%22conditions%22%3A%5B%7B%22propertyId%22%3A%22P17%22%2C%22propertyDataType%22%3A%22wikibase-item%22%2C%22propertyValueRelation%22%3A%22matching%22%2C%22referenceRelation%22%3A%22regardless%22%2C%22value%22%3A%22Q38%22%2C%22subclasses%22%3Atrue%2C%22conditionRelation%22%3Anull%2C%22negate%22%3Afalse%7D%5D%2C%22limit%22%3A100%2C%22useLimit%22%3Atrue%2C%22omitLabels%22%3Afalse%7D 
+
+## Week 1
+I followed the guide to install django in my local computer.
+I needed to install postgresql server to my local computer. I uses pip3 commands to install postgresql. It required java. I installed java but despite all the efforts, I could not configure java local variable.
+I switched to brew commands to install postgresql. It worked. I used my admin username and set a password to postgresql. I used the same initials in djangogirls wizard. It worked in local.
+
+I could not deploy the code to pythonanywhere server. 
