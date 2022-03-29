@@ -27,3 +27,6 @@ I could not deploy the code to pythonanywhere server.
 ## Requirements elicitation
 I have analyzed online learning portals such as udemy, coursera and udacity. I have talked with a friend who is a teacher. Also I have searched the internet about educators and psychiatrist.
 There should be some preliminary tests to know candidate. The tests can be general, specific topic and psychological.  
+### General appetite tests 
+There can be IQ or general appetite test to identify a student to provide a special content to him or her.
+ 
