@@ -29,4 +29,5 @@ I have analyzed online learning portals such as udemy, coursera and udacity. I h
 There should be some preliminary tests to know candidate. The tests can be general, specific topic and psychological.  
 ### General appetite tests 
 There can be IQ or general appetite test to identify a student to provide a special content to him or her.
- 
+### psychological tests
+some people are introverted, extroverted and some are ambivert. Knowing the personality of the student can enable the software to provide specialized content or guidance. For example, if the person is introverted, the software can suggest much more reading or individual study suggestions and less social interaction. If the person is extroverted the software can suggest chatting and social interaction. 
