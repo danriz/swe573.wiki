@@ -1,4 +1,6 @@
 # Welcome to SWE 573 Course Wiki
+I added my project requirements. You can navigate to the requirements elicitation from the right menu.
+
 I will document all the increments during swe 573 course here.
 
 ## Week 1
@@ -21,3 +23,7 @@ I needed to install postgresql server to my local computer. I uses pip3 commands
 I switched to brew commands to install postgresql. It worked. I used my admin username and set a password to postgresql. I used the same initials in djangogirls wizard. It worked in local.
 
 I could not deploy the code to pythonanywhere server. 
+
+##Requirements elicitation
+I have analyzed online learning portals such as udemy, coursera and udacity. I have talked with a friend who is a teacher. Also I have searched the internet about educators and psychiatrist.
+There should be some preliminary tests to know candidate. The tests can be general, specific topic and psychological.  
