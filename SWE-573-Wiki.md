@@ -35,3 +35,5 @@ According to the psychiatrists, some people are introverted, extroverted and som
 Suppose you are designing a python course. If a person knows mathematics very well, knows another programming language but new to python. Does the person will face the same course content with a person whose math level is limited, do not know any programming language? of course not. Also he former person's requirements from the interaction in the class is different than the later one. 
 ## learning portal limitations
 I can design portals but teaching is something different. Teaching requires pedagogic formation academic skills. When I checked toptal and turing web portals, I realized that filtering candidates are crucial. 
+## quizlet site
+quizlet can be a good example for question preparation. In other words, test question preparation in a system like quizlet can be a good idea for preparing IQ, verbal, content specific tests.
